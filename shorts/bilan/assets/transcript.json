@@ -1,0 +1,1130 @@
+[
+  {
+    "text": "L'année",
+    "start": 0.01,
+    "end": 0.71,
+    "id": "w0"
+  },
+  {
+    "text": "touche",
+    "start": 0.71,
+    "end": 1.25,
+    "id": "w1"
+  },
+  {
+    "text": "à",
+    "start": 1.3,
+    "end": 1.44,
+    "id": "w2"
+  },
+  {
+    "text": "sa",
+    "start": 1.44,
+    "end": 1.65,
+    "id": "w3"
+  },
+  {
+    "text": "fin,",
+    "start": 1.65,
+    "end": 2.1,
+    "id": "w4"
+  },
+  {
+    "text": "et",
+    "start": 2.12,
+    "end": 2.2,
+    "id": "w5"
+  },
+  {
+    "text": "peut-être",
+    "start": 2.2,
+    "end": 2.68,
+    "id": "w6"
+  },
+  {
+    "text": "que",
+    "start": 2.68,
+    "end": 2.81,
+    "id": "w7"
+  },
+  {
+    "text": "tu",
+    "start": 2.86,
+    "end": 2.91,
+    "id": "w8"
+  },
+  {
+    "text": "regardes",
+    "start": 2.91,
+    "end": 3.29,
+    "id": "w9"
+  },
+  {
+    "text": "derrière",
+    "start": 3.29,
+    "end": 3.64,
+    "id": "w10"
+  },
+  {
+    "text": "toi",
+    "start": 3.73,
+    "end": 4,
+    "id": "w11"
+  },
+  {
+    "text": "avec",
+    "start": 4,
+    "end": 4.22,
+    "id": "w12"
+  },
+  {
+    "text": "des",
+    "start": 4.22,
+    "end": 4.4,
+    "id": "w13"
+  },
+  {
+    "text": "regrets,",
+    "start": 4.4,
+    "end": 5.64,
+    "id": "w14"
+  },
+  {
+    "text": "de",
+    "start": 5.65,
+    "end": 5.78,
+    "id": "w15"
+  },
+  {
+    "text": "la",
+    "start": 5.78,
+    "end": 5.92,
+    "id": "w16"
+  },
+  {
+    "text": "fatigue,",
+    "start": 5.92,
+    "end": 6.51,
+    "id": "w17"
+  },
+  {
+    "text": "ou",
+    "start": 6.51,
+    "end": 6.7,
+    "id": "w18"
+  },
+  {
+    "text": "des",
+    "start": 6.7,
+    "end": 6.75,
+    "id": "w19"
+  },
+  {
+    "text": "rêves",
+    "start": 6.88,
+    "end": 7.26,
+    "id": "w20"
+  },
+  {
+    "text": "qui",
+    "start": 7.26,
+    "end": 7.47,
+    "id": "w21"
+  },
+  {
+    "text": "n'ont",
+    "start": 7.47,
+    "end": 7.82,
+    "id": "w22"
+  },
+  {
+    "text": "pas",
+    "start": 7.82,
+    "end": 8.02,
+    "id": "w23"
+  },
+  {
+    "text": "abouti.",
+    "start": 8.09,
+    "end": 8.76,
+    "id": "w24"
+  },
+  {
+    "text": "Arrête-toi",
+    "start": 8.77,
+    "end": 9.86,
+    "id": "w25"
+  },
+  {
+    "text": "un",
+    "start": 10,
+    "end": 10.32,
+    "id": "w26"
+  },
+  {
+    "text": "instant.",
+    "start": 10.88,
+    "end": 11.64,
+    "id": "w27"
+  },
+  {
+    "text": "Écoute",
+    "start": 11.65,
+    "end": 11.99,
+    "id": "w28"
+  },
+  {
+    "text": "bien.",
+    "start": 12.07,
+    "end": 12.63,
+    "id": "w29"
+  },
+  {
+    "text": "Avant",
+    "start": 12.65,
+    "end": 12.99,
+    "id": "w30"
+  },
+  {
+    "text": "de",
+    "start": 13.07,
+    "end": 13.2,
+    "id": "w31"
+  },
+  {
+    "text": "tourner",
+    "start": 13.2,
+    "end": 13.73,
+    "id": "w32"
+  },
+  {
+    "text": "la",
+    "start": 13.73,
+    "end": 13.89,
+    "id": "w33"
+  },
+  {
+    "text": "page,",
+    "start": 13.89,
+    "end": 14.4,
+    "id": "w34"
+  },
+  {
+    "text": "prends",
+    "start": 14.76,
+    "end": 14.88,
+    "id": "w35"
+  },
+  {
+    "text": "le",
+    "start": 14.88,
+    "end": 15.02,
+    "id": "w36"
+  },
+  {
+    "text": "temps",
+    "start": 15.09,
+    "end": 15.44,
+    "id": "w37"
+  },
+  {
+    "text": "de",
+    "start": 15.44,
+    "end": 15.59,
+    "id": "w38"
+  },
+  {
+    "text": "dire",
+    "start": 15.61,
+    "end": 15.92,
+    "id": "w39"
+  },
+  {
+    "text": "merci.",
+    "start": 15.92,
+    "end": 16.64,
+    "id": "w40"
+  },
+  {
+    "text": "La",
+    "start": 16.65,
+    "end": 16.86,
+    "id": "w41"
+  },
+  {
+    "text": "Bible",
+    "start": 16.86,
+    "end": 17.41,
+    "id": "w42"
+  },
+  {
+    "text": "dit",
+    "start": 17.41,
+    "end": 17.73,
+    "id": "w43"
+  },
+  {
+    "text": "«",
+    "start": 17.73,
+    "end": 17.75,
+    "id": "w44"
+  },
+  {
+    "text": "Mon",
+    "start": 17.89,
+    "end": 18.04,
+    "id": "w45"
+  },
+  {
+    "text": "âme",
+    "start": 18.04,
+    "end": 18.51,
+    "id": "w46"
+  },
+  {
+    "text": "bénit",
+    "start": 18.76,
+    "end": 19.02,
+    "id": "w47"
+  },
+  {
+    "text": "l'éternel",
+    "start": 19.09,
+    "end": 20.05,
+    "id": "w48"
+  },
+  {
+    "text": "et",
+    "start": 20.05,
+    "end": 20.27,
+    "id": "w49"
+  },
+  {
+    "text": "n'oublie",
+    "start": 20.27,
+    "end": 21.12,
+    "id": "w50"
+  },
+  {
+    "text": "aucun",
+    "start": 21.17,
+    "end": 21.7,
+    "id": "w51"
+  },
+  {
+    "text": "de",
+    "start": 21.7,
+    "end": 21.74,
+    "id": "w52"
+  },
+  {
+    "text": "ses",
+    "start": 21.8,
+    "end": 22.07,
+    "id": "w53"
+  },
+  {
+    "text": "bienfaits",
+    "start": 22.29,
+    "end": 23.2,
+    "id": "w54"
+  },
+  {
+    "text": "».",
+    "start": 23.28,
+    "end": 23.35,
+    "id": "w55"
+  },
+  {
+    "text": "Psalm",
+    "start": 23.77,
+    "end": 24.27,
+    "id": "w56"
+  },
+  {
+    "text": "103,",
+    "start": 24.27,
+    "end": 25.4,
+    "id": "w57"
+  },
+  {
+    "text": "verset",
+    "start": 25.81,
+    "end": 26.01,
+    "id": "w58"
+  },
+  {
+    "text": "2",
+    "start": 26.06,
+    "end": 26.31,
+    "id": "w59"
+  },
+  {
+    "text": "«",
+    "start": 26.36,
+    "end": 26.41,
+    "id": "w60"
+  },
+  {
+    "text": "Pour",
+    "start": 26.42,
+    "end": 26.83,
+    "id": "w61"
+  },
+  {
+    "text": "chaque",
+    "start": 26.83,
+    "end": 27.4,
+    "id": "w62"
+  },
+  {
+    "text": "porte",
+    "start": 27.49,
+    "end": 27.97,
+    "id": "w63"
+  },
+  {
+    "text": "ouverte,",
+    "start": 27.97,
+    "end": 28.84,
+    "id": "w64"
+  },
+  {
+    "text": "merci.",
+    "start": 28.96,
+    "end": 29.8,
+    "id": "w65"
+  },
+  {
+    "text": "Pour",
+    "start": 29.8,
+    "end": 29.89,
+    "id": "w66"
+  },
+  {
+    "text": "chaque",
+    "start": 29.89,
+    "end": 30.04,
+    "id": "w67"
+  },
+  {
+    "text": "protection",
+    "start": 30.04,
+    "end": 30.32,
+    "id": "w68"
+  },
+  {
+    "text": "que",
+    "start": 30.36,
+    "end": 30.61,
+    "id": "w69"
+  },
+  {
+    "text": "tu",
+    "start": 30.61,
+    "end": 30.67,
+    "id": "w70"
+  },
+  {
+    "text": "n'as",
+    "start": 30.7,
+    "end": 30.84,
+    "id": "w71"
+  },
+  {
+    "text": "pas",
+    "start": 30.93,
+    "end": 30.95,
+    "id": "w72"
+  },
+  {
+    "text": "vu,",
+    "start": 31.02,
+    "end": 31.08,
+    "id": "w73"
+  },
+  {
+    "text": "merci.",
+    "start": 31.08,
+    "end": 32.47,
+    "id": "w74"
+  },
+  {
+    "text": "Même",
+    "start": 33.17,
+    "end": 33.5,
+    "id": "w75"
+  },
+  {
+    "text": "pour",
+    "start": 33.5,
+    "end": 33.83,
+    "id": "w76"
+  },
+  {
+    "text": "les",
+    "start": 33.83,
+    "end": 34.03,
+    "id": "w77"
+  },
+  {
+    "text": "épreuves",
+    "start": 34.09,
+    "end": 34.75,
+    "id": "w78"
+  },
+  {
+    "text": "qui",
+    "start": 34.75,
+    "end": 35,
+    "id": "w79"
+  },
+  {
+    "text": "t'ont",
+    "start": 35,
+    "end": 35.41,
+    "id": "w80"
+  },
+  {
+    "text": "rendu",
+    "start": 35.46,
+    "end": 35.83,
+    "id": "w81"
+  },
+  {
+    "text": "plus",
+    "start": 35.83,
+    "end": 36.17,
+    "id": "w82"
+  },
+  {
+    "text": "fort,",
+    "start": 36.17,
+    "end": 36.68,
+    "id": "w83"
+  },
+  {
+    "text": "merci.",
+    "start": 36.68,
+    "end": 37.39,
+    "id": "w84"
+  },
+  {
+    "text": "Dieu",
+    "start": 37.45,
+    "end": 37.79,
+    "id": "w85"
+  },
+  {
+    "text": "était",
+    "start": 37.89,
+    "end": 38.48,
+    "id": "w86"
+  },
+  {
+    "text": "là,",
+    "start": 38.48,
+    "end": 38.94,
+    "id": "w87"
+  },
+  {
+    "text": "à",
+    "start": 38.94,
+    "end": 39.05,
+    "id": "w88"
+  },
+  {
+    "text": "chaque",
+    "start": 39.56,
+    "end": 39.75,
+    "id": "w89"
+  },
+  {
+    "text": "étape.",
+    "start": 39.75,
+    "end": 40.72,
+    "id": "w90"
+  },
+  {
+    "text": "Et",
+    "start": 40.73,
+    "end": 40.86,
+    "id": "w91"
+  },
+  {
+    "text": "ce",
+    "start": 40.86,
+    "end": 41,
+    "id": "w92"
+  },
+  {
+    "text": "que",
+    "start": 41,
+    "end": 41.22,
+    "id": "w93"
+  },
+  {
+    "text": "tu",
+    "start": 41.22,
+    "end": 41.36,
+    "id": "w94"
+  },
+  {
+    "text": "n'as",
+    "start": 41.36,
+    "end": 41.59,
+    "id": "w95"
+  },
+  {
+    "text": "pas",
+    "start": 41.59,
+    "end": 41.82,
+    "id": "w96"
+  },
+  {
+    "text": "pu",
+    "start": 41.82,
+    "end": 41.97,
+    "id": "w97"
+  },
+  {
+    "text": "accomplir,",
+    "start": 41.97,
+    "end": 42.79,
+    "id": "w98"
+  },
+  {
+    "text": "ce",
+    "start": 42.84,
+    "end": 42.93,
+    "id": "w99"
+  },
+  {
+    "text": "que",
+    "start": 42.93,
+    "end": 43.1,
+    "id": "w100"
+  },
+  {
+    "text": "tu",
+    "start": 43.17,
+    "end": 43.27,
+    "id": "w101"
+  },
+  {
+    "text": "regrettes,",
+    "start": 43.32,
+    "end": 44.03,
+    "id": "w102"
+  },
+  {
+    "text": "dépose-le",
+    "start": 44.09,
+    "end": 44.74,
+    "id": "w103"
+  },
+  {
+    "text": "aujourd'hui.",
+    "start": 44.74,
+    "end": 45.8,
+    "id": "w104"
+  },
+  {
+    "text": "Il",
+    "start": 45.89,
+    "end": 46.08,
+    "id": "w105"
+  },
+  {
+    "text": "dit,",
+    "start": 46.08,
+    "end": 46.57,
+    "id": "w106"
+  },
+  {
+    "text": "voici,",
+    "start": 46.57,
+    "end": 47.25,
+    "id": "w107"
+  },
+  {
+    "text": "je",
+    "start": 47.25,
+    "end": 47.45,
+    "id": "w108"
+  },
+  {
+    "text": "vais",
+    "start": 47.45,
+    "end": 47.85,
+    "id": "w109"
+  },
+  {
+    "text": "faire",
+    "start": 48,
+    "end": 48.35,
+    "id": "w110"
+  },
+  {
+    "text": "une",
+    "start": 48.36,
+    "end": 48.64,
+    "id": "w111"
+  },
+  {
+    "text": "chose",
+    "start": 48.65,
+    "end": 49.15,
+    "id": "w112"
+  },
+  {
+    "text": "nouvelle.",
+    "start": 49.15,
+    "end": 50.18,
+    "id": "w113"
+  },
+  {
+    "text": "»",
+    "start": 50.24,
+    "end": 50.33,
+    "id": "w114"
+  },
+  {
+    "text": "Isaïe",
+    "start": 50.33,
+    "end": 50.81,
+    "id": "w115"
+  },
+  {
+    "text": "43,",
+    "start": 50.81,
+    "end": 51.59,
+    "id": "w116"
+  },
+  {
+    "text": "verset",
+    "start": 51.59,
+    "end": 52.18,
+    "id": "w117"
+  },
+  {
+    "text": "19.",
+    "start": 52.18,
+    "end": 54.51,
+    "id": "w118"
+  },
+  {
+    "text": "Prions",
+    "start": 54.71,
+    "end": 54.87,
+    "id": "w119"
+  },
+  {
+    "text": "ensemble.",
+    "start": 54.87,
+    "end": 55.08,
+    "id": "w120"
+  },
+  {
+    "text": "Père,",
+    "start": 55.09,
+    "end": 55.71,
+    "id": "w121"
+  },
+  {
+    "text": "merci",
+    "start": 55.71,
+    "end": 56.17,
+    "id": "w122"
+  },
+  {
+    "text": "pour",
+    "start": 56.33,
+    "end": 56.45,
+    "id": "w123"
+  },
+  {
+    "text": "cette",
+    "start": 57.2,
+    "end": 57.21,
+    "id": "w124"
+  },
+  {
+    "text": "année.",
+    "start": 57.25,
+    "end": 58.12,
+    "id": "w125"
+  },
+  {
+    "text": "Pardonne-moi",
+    "start": 58.13,
+    "end": 58.91,
+    "id": "w126"
+  },
+  {
+    "text": "pour",
+    "start": 58.91,
+    "end": 59.18,
+    "id": "w127"
+  },
+  {
+    "text": "mes",
+    "start": 59.18,
+    "end": 59.23,
+    "id": "w128"
+  },
+  {
+    "text": "erreurs.",
+    "start": 59.36,
+    "end": 60.08,
+    "id": "w129"
+  },
+  {
+    "text": "Guérie",
+    "start": 60.09,
+    "end": 60.65,
+    "id": "w130"
+  },
+  {
+    "text": "mes",
+    "start": 60.65,
+    "end": 60.94,
+    "id": "w131"
+  },
+  {
+    "text": "blessures",
+    "start": 60.94,
+    "end": 61.84,
+    "id": "w132"
+  },
+  {
+    "text": "et",
+    "start": 61.84,
+    "end": 62.05,
+    "id": "w133"
+  },
+  {
+    "text": "remets-moi",
+    "start": 62.2,
+    "end": 63.09,
+    "id": "w134"
+  },
+  {
+    "text": "en",
+    "start": 63.09,
+    "end": 63.29,
+    "id": "w135"
+  },
+  {
+    "text": "paix.",
+    "start": 63.3,
+    "end": 64.08,
+    "id": "w136"
+  },
+  {
+    "text": "Je",
+    "start": 64.09,
+    "end": 64.23,
+    "id": "w137"
+  },
+  {
+    "text": "remets",
+    "start": 64.23,
+    "end": 64.69,
+    "id": "w138"
+  },
+  {
+    "text": "2026",
+    "start": 64.69,
+    "end": 65.45,
+    "id": "w139"
+  },
+  {
+    "text": "entre",
+    "start": 65.45,
+    "end": 66.02,
+    "id": "w140"
+  },
+  {
+    "text": "tes",
+    "start": 66.2,
+    "end": 66.21,
+    "id": "w141"
+  },
+  {
+    "text": "mains,",
+    "start": 66.25,
+    "end": 66.76,
+    "id": "w142"
+  },
+  {
+    "text": "et",
+    "start": 66.83,
+    "end": 66.9,
+    "id": "w143"
+  },
+  {
+    "text": "j'entre",
+    "start": 66.95,
+    "end": 67.38,
+    "id": "w144"
+  },
+  {
+    "text": "dans",
+    "start": 67.38,
+    "end": 67.64,
+    "id": "w145"
+  },
+  {
+    "text": "la",
+    "start": 67.64,
+    "end": 67.73,
+    "id": "w146"
+  },
+  {
+    "text": "nouvelle",
+    "start": 67.81,
+    "end": 68.29,
+    "id": "w147"
+  },
+  {
+    "text": "année",
+    "start": 68.29,
+    "end": 68.6,
+    "id": "w148"
+  },
+  {
+    "text": "avec",
+    "start": 68.61,
+    "end": 68.87,
+    "id": "w149"
+  },
+  {
+    "text": "confiance.",
+    "start": 68.87,
+    "end": 69.51,
+    "id": "w150"
+  },
+  {
+    "text": "Fais",
+    "start": 69.69,
+    "end": 70.03,
+    "id": "w151"
+  },
+  {
+    "text": "de",
+    "start": 70.11,
+    "end": 70.22,
+    "id": "w152"
+  },
+  {
+    "text": "moi",
+    "start": 70.22,
+    "end": 70.48,
+    "id": "w153"
+  },
+  {
+    "text": "un",
+    "start": 70.48,
+    "end": 70.66,
+    "id": "w154"
+  },
+  {
+    "text": "témoin",
+    "start": 70.66,
+    "end": 71.21,
+    "id": "w155"
+  },
+  {
+    "text": "de",
+    "start": 71.21,
+    "end": 71.39,
+    "id": "w156"
+  },
+  {
+    "text": "ton",
+    "start": 71.39,
+    "end": 71.66,
+    "id": "w157"
+  },
+  {
+    "text": "amour,",
+    "start": 71.8,
+    "end": 72.36,
+    "id": "w158"
+  },
+  {
+    "text": "au",
+    "start": 72.36,
+    "end": 72.55,
+    "id": "w159"
+  },
+  {
+    "text": "nom",
+    "start": 72.55,
+    "end": 72.83,
+    "id": "w160"
+  },
+  {
+    "text": "de",
+    "start": 72.83,
+    "end": 72.99,
+    "id": "w161"
+  },
+  {
+    "text": "Jésus.",
+    "start": 73.05,
+    "end": 73.79,
+    "id": "w162"
+  },
+  {
+    "text": "Amen.",
+    "start": 73.79,
+    "end": 75.52,
+    "id": "w163"
+  },
+  {
+    "text": "Si",
+    "start": 75.53,
+    "end": 75.68,
+    "id": "w164"
+  },
+  {
+    "text": "cette",
+    "start": 75.68,
+    "end": 76.09,
+    "id": "w165"
+  },
+  {
+    "text": "parole",
+    "start": 76.09,
+    "end": 76.58,
+    "id": "w166"
+  },
+  {
+    "text": "t'a",
+    "start": 76.58,
+    "end": 76.78,
+    "id": "w167"
+  },
+  {
+    "text": "touché,",
+    "start": 76.78,
+    "end": 77.52,
+    "id": "w168"
+  },
+  {
+    "text": "partage-la",
+    "start": 77.64,
+    "end": 78.07,
+    "id": "w169"
+  },
+  {
+    "text": "à",
+    "start": 78.12,
+    "end": 78.13,
+    "id": "w170"
+  },
+  {
+    "text": "quelqu'un",
+    "start": 78.13,
+    "end": 78.62,
+    "id": "w171"
+  },
+  {
+    "text": "que",
+    "start": 78.63,
+    "end": 78.8,
+    "id": "w172"
+  },
+  {
+    "text": "tu",
+    "start": 78.8,
+    "end": 78.91,
+    "id": "w173"
+  },
+  {
+    "text": "aimes.",
+    "start": 78.91,
+    "end": 79.44,
+    "id": "w174"
+  },
+  {
+    "text": "Abonne-toi",
+    "start": 79.45,
+    "end": 80.45,
+    "id": "w175"
+  },
+  {
+    "text": "et",
+    "start": 80.45,
+    "end": 80.55,
+    "id": "w176"
+  },
+  {
+    "text": "active",
+    "start": 80.69,
+    "end": 80.97,
+    "id": "w177"
+  },
+  {
+    "text": "la",
+    "start": 80.97,
+    "end": 81.56,
+    "id": "w178"
+  },
+  {
+    "text": "cloche.",
+    "start": 81.56,
+    "end": 82.44,
+    "id": "w179"
+  },
+  {
+    "text": "Que",
+    "start": 82.45,
+    "end": 82.61,
+    "id": "w180"
+  },
+  {
+    "text": "Dieu",
+    "start": 82.61,
+    "end": 82.79,
+    "id": "w181"
+  },
+  {
+    "text": "te",
+    "start": 82.87,
+    "end": 82.94,
+    "id": "w182"
+  },
+  {
+    "text": "bénisse,",
+    "start": 82.94,
+    "end": 83.43,
+    "id": "w183"
+  },
+  {
+    "text": "toi",
+    "start": 83.43,
+    "end": 83.55,
+    "id": "w184"
+  },
+  {
+    "text": "et",
+    "start": 83.55,
+    "end": 83.69,
+    "id": "w185"
+  },
+  {
+    "text": "ta",
+    "start": 83.69,
+    "end": 83.83,
+    "id": "w186"
+  },
+  {
+    "text": "famille.",
+    "start": 83.83,
+    "end": 84.44,
+    "id": "w187"
+  }
+]
